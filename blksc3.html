@@ -20,7 +20,8 @@
 			globalThis.sc = sc;
 			globalThis.sl = sl;
 			globalThis.blk = blk;
-			sl.addLoadUrlMethods();
+			sl.addLoadUrlBuiltinMethods();
+			sl.addKernelBuiltinMethods();
 			window.onload = function () {
 				globalThis.globalScSynth = sc.ScSynthWasm();
 				sc.sc3MouseInit(globalScSynth);
@@ -28,7 +29,7 @@
 				sl.assignGlobals();
 				sl.setSplDir('lib/scsynth-wasm-builds/lib/spl');
 				sl.loadUrl('*Load*', 'Package/Meta/PackageIndex.sl').then(function () {
-					sl.primitiveLoadPackageSequence([
+					sl.loadPackageSequence([
 						'Kernel',
 						'StandardLibrary',
 						'SuperColliderLibrary',

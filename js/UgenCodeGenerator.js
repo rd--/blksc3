@@ -15,7 +15,7 @@ Blockly.JavaScript.forBlock['Sc_AmpComp'] = function(block) {
 	return ugenCodeGen(Blockly, block, 'ampComp', ['FREQ', 'ROOT', 'EXP'], true);
 };
 Blockly.JavaScript.forBlock['Sc_Amplitude'] = function(block) {
-	return ugenCodeGen(Blockly, block, 'amplitude', ['IN', 'ATTACKTIME', 'RELEASETIME'], true);
+	return ugenCodeGen(Blockly, block, 'amplitudeFollower', ['IN', 'ATTACKTIME', 'RELEASETIME'], true);
 };
 Blockly.JavaScript.forBlock['Sc_BBandPass'] = function(block) {
 	return ugenCodeGen(Blockly, block, 'bBandPass', ['IN', 'FREQ', 'BW'], true);
